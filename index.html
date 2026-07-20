@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>1971 Liberation War — Report Series</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/report-theme.css">
+<style>
+  .report-list{
+    display:grid;grid-template-columns:1fr 1fr;gap:18px;
+    margin:8px 0 100px;
+  }
+  @media(max-width:640px){ .report-list{grid-template-columns:1fr;} }
+
+  .report-card{
+    background:var(--white);border:1px solid var(--line);
+    padding:22px 24px;position:relative;
+  }
+  .report-card .rc-eyebrow{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;
+    letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-soft);
+    margin-bottom:6px;
+  }
+  .report-card h3{
+    font-family:'Source Serif 4',serif;font-weight:600;font-size:1.2rem;
+    margin:0 0 8px;
+  }
+  .report-card p{ font-size:14px;color:var(--ink-soft);margin:0; }
+  .report-card a.rc-link{
+    position:absolute;inset:0;text-decoration:none;color:inherit;
+  }
+  .report-card.is-live{ border-left:3px solid var(--accent-a); }
+  .report-card.is-planned{
+    border-left:3px solid var(--line);
+    opacity:0.6;
+  }
+  .report-card .rc-status{
+    display:inline-block;font-family:'IBM Plex Mono',monospace;
+    font-size:10.5px;letter-spacing:0.06em;text-transform:uppercase;
+    color:var(--ink-soft);margin-top:10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="divide"><span class="tone-a"></span><span class="tone-b"></span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Report Series · 1971</div>
+    <h1 class="title">The 1971 Liberation <em>War</em></h1>
+    <p class="subtitle">A set of standalone reports covering the causes, campaigns and consequences of the 1971 Liberation War — starting with the economic disparity that set the stage, and expanding from there.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="report-list">
+
+    <div class="report-card is-live">
+      <a class="rc-link" href="two_wings_report.html" aria-label="Open: Two Wings, One State"></a>
+      <div class="rc-eyebrow">Economics</div>
+      <h3>Two Wings, One State</h3>
+      <p>How a shared strategy of catch-up industrialization produced two divergent economies — and how the widening gap between East and West Pakistan became the defining political fact of a generation.</p>
+      <span class="rc-status">Available</span>
+    </div>
+
+    <div class="report-card is-planned">
+      <div class="rc-eyebrow">Military</div>
+      <h3>Military Planning</h3>
+      <p>The strategic and operational planning on both sides in the lead-up to the war.</p>
+      <span class="rc-status">Planned</span>
+    </div>
+
+    <div class="report-card is-planned">
+      <div class="rc-eyebrow">Military</div>
+      <h3>Operation Searchlight</h3>
+      <p>The March 1971 crackdown that opened the war.</p>
+      <span class="rc-status">Planned</span>
+    </div>
+
+  </div>
+</main>
+
+<div class="divide"><span class="tone-b"></span><span class="tone-a"></span></div>
+
+</body>
+</html>

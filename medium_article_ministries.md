@@ -1,10 +1,10 @@
-# They Had Seen This Before: 1954, 1957 and the Election of 1970
+# Winning Was Not Enough: Why Bengalis Doubted the Promise of 1970
 
-### When Sheikh Mujibur Rahman won Pakistan's first general election, many Bengalis doubted he would be allowed to govern. They had two reasons to think so.
+### When Sheikh Mujibur Rahman won Pakistan's first general election, many Bengalis feared he would never be allowed to govern. What happened in 1954 and 1957 gave them reason to.
 
-![Sheikh Mujibur Rahman, reading a speech at a microphone, with Prime Minister Suhrawardy and Chinese premier Zhou Enlai standing beside him.](medium_charts_ministries/02-mujib-suhrawardy-zhou.jpg)
+![Black-and-white photograph of Sheikh Mujibur Rahman, in glasses and a dark waistcoat, bending over a ballot box to cast a vote as other people look on.](medium_charts_ministries/06-mujib-casting-ballot-1970.jpg)
 
-*A young Sheikh Mujib speaks in Dhaka in 1956, as Prime Minister H. S. Suhrawardy (left) and Chinese premier Zhou Enlai listen. Within a year or so, Suhrawardy was out of office. Photographer unknown, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mujib_Suhrawardy_Zhou_Enlai.jpg). Listed as public domain.*
+*Sheikh Mujibur Rahman casts a vote on 7 December 1970. The Awami League won a majority, but it was never allowed to govern Pakistan. Photographer unknown, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sheikh_Mujibur_Rahman_casting_ballot_1970_election.jpg). Listed as public domain. Contrast adjusted.*
 
 On 7 March 1971, Sheikh Mujibur Rahman stood before a vast crowd in Dhaka. Three months earlier his party had won an outright majority in Pakistan's national election. He should have been preparing to become prime minister. Instead, he was explaining why it had not happened, and he reached for history.
 
@@ -40,17 +40,21 @@ There is a telling postscript. Within about two years, the supposed traitor had 
 
 ## 2. Was the Communist threat real?
 
-Speaking privately to the Americans, Prime Minister Mohammad Ali Bogra gave a different emphasis. He did not mention the newspaper interview. The trouble, he said, was "known Communists occupying positions" in Huq's government. Huq had asked for three more months, and Karachi would not risk it. [[8]](https://history.state.gov/historicaldocuments/frus1952-54v11p2/d1151)
+Speaking privately to the Americans, Prime Minister Mohammad Ali Bogra gave a different emphasis. He did not mention the newspaper interview. The trouble, he said, was "known Communists occupying positions" in Huq's government. [[8]](https://history.state.gov/historicaldocuments/frus1952-54v11p2/d1151)
 
-Was that a real danger, or an excuse made to please Washington? The CIA's own files suggest a bit of both.
+The word carried weight in Washington. This was the Cold War, and the United States saw any Communist gain in Asia as a gain for Moscow and Peking. Was the danger in East Bengal real, or an excuse made to please the Americans? The CIA's own files suggest a bit of both.
+
+![Poster map of Vietnam with Vietnamese text. The north is dark, with burning houses and soldiers attacking people. Others run across the 17th parallel to a green, peaceful south, where a man waits to welcome them.](medium_charts_ministries/05-usia-vietnam-poster-1954.jpg)
+
+*A US Information Agency poster from August 1954 urges people in North Vietnam to "move to the South to avoid communism." Washington was fighting the same battle across Asia. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Propaganda_poster_exhorting_Northern_Vietnamese_to_move_South_during_Operation_Passage_to_Freedom_-_306-ppb-225-2012-001-pr.jpg). Public domain.*
 
 The Communists were certainly there. After the election, the agency counted 14 Communists and secret sympathisers who had run on the United Front's ticket. [[9]](https://www.cia.gov/readingroom/document/cia-rdp80r01443r000200190003-8) On 20 May, five days after the Adamjee riot, it warned that unless Huq restored order, Communists "spearheaded by their supporters in the ministry may make a strong bid for control of the province." [[10]](https://www.cia.gov/readingroom/document/03006390) By June it reported 24 "outright and underground" Communists in the provincial legislature. Maulana Bhashani, one of the Front's main leaders, was then in East Berlin after attending a Communist peace congress. The briefing called Communist infiltration and agitation "certain." [[4]](https://www.cia.gov/readingroom/document/cia-rdp80r01443r000200310009-8)
 
 But 24 members in a house of 309 is less than one in twelve. Nothing in the files consulted here calls Huq himself a Communist. The CIA placed him with the "conservative elements" of his cabinet and hoped he would restore order. [[10]](https://www.cia.gov/readingroom/document/03006390) Nor did it think Communism had won the election. Its analysts pointed instead to East Bengal's "step-child status within Pakistan," a poor economy and an unpopular Muslim League. [[11]](https://www.cia.gov/readingroom/document/cia-rdp79r00904a000100050044-0)
 
-The weakest part of the case was the riot. Huq denied that Communists had been behind the violence. [[2]](https://nihcr.edu.pk/Latest_English_Journal/5%20%20ALLIANCE%20POLITICS%20IN%20PAKISTAN.pdf) A later study, drawing on police and court records, traces the Adamjee killings mainly to a breakdown between workers and management. It also rejects the opposite theory, popular among Bengalis, that Karachi had staged them. [[12]](https://doi.org/10.1017/S0026749X19000416) Whoever was to blame, the CIA noted that Karachi had "taken advantage of the riots" to begin rounding up Communists in both wings. [[10]](https://www.cia.gov/readingroom/document/03006390)
+Huq denied that Communists were behind the riot. [[2]](https://nihcr.edu.pk/Latest_English_Journal/5%20%20ALLIANCE%20POLITICS%20IN%20PAKISTAN.pdf) A later study, drawing on police and court records, traces the Adamjee killings mainly to a breakdown between workers and management. It also rejects the opposite theory, popular among Bengalis, that Karachi had staged them. [[12]](https://doi.org/10.1017/S0026749X19000416) Whoever was to blame, the CIA noted that Karachi had "taken advantage of the riots" to begin rounding up Communists in both wings. [[10]](https://www.cia.gov/readingroom/document/03006390)
 
-So the threat was not a hoax. But Communists in the United Front were not the same thing as a government under Communist control, and no evidence of that has turned up in these files. A limited security problem could not, by itself, justify a much larger political decision. Arresting a few dozen suspects did not require removing a government that had just won a landslide. In July, the Communist Party itself was banned. [[13]](https://nja.pastic.gov.pk/PJCIS/index.php/PRJAH/article/download/35168/34259/37675)
+So the threat was not a hoax, but nothing in these files shows a government under Communist control. In July, the Communist Party itself was banned. [[13]](https://nja.pastic.gov.pk/PJCIS/index.php/PRJAH/article/download/35168/34259/37675)
 
 The CIA even feared the dismissal might backfire. With the Front's leaders gone, it warned, the Communists could become its "residuary legatees," the ones left to inherit its following. [[4]](https://www.cia.gov/readingroom/document/cia-rdp80r01443r000200310009-8)
 
@@ -71,6 +75,10 @@ One American had seen the danger clearly. On 2 April, before Huq was even sworn 
 ## 4. 1957: resign or be dismissed
 
 The second case reached higher. In September 1956, Huseyn Shaheed Suhrawardy, leader of the Awami League, became prime minister of all Pakistan.
+
+![Sheikh Mujibur Rahman, reading a speech at a microphone, with Prime Minister Suhrawardy and Chinese premier Zhou Enlai standing beside him.](medium_charts_ministries/02-mujib-suhrawardy-zhou.jpg)
+
+*A young Sheikh Mujib speaks in Dhaka in 1956, as Prime Minister H. S. Suhrawardy (left) and Chinese premier Zhou Enlai listen. Photographer unknown, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mujib_Suhrawardy_Zhou_Enlai.jpg). Listed as public domain.*
 
 He was hardly a rebel. He defended Pakistan's alliances with the West, at the cost of splitting his own party. He also supported One Unit, the scheme that in 1955 had merged the western provinces into a single block. A CIA bulletin later credited him with "the most effective leadership since Liaquat Ali Khan," the country's first prime minister. [[17]](https://www.cia.gov/readingroom/document/03153732)
 
@@ -93,6 +101,8 @@ The sharpest fight was over ships. Abul Mansur Ahmad, by then commerce minister,
 There was also the calendar. Ikramullah believed he was removed to stop the general election due in November 1958. [21] That election never came. In October 1958 Mirza abrogated the constitution and declared martial law, and within weeks Ayub had removed him too.
 
 The Americans, this time, lost a man they liked. Their ambassador, James Langley, called Mirza and Suhrawardy "our great hope here." [[23]](https://history.state.gov/historicaldocuments/frus1955-57v08/d224) He also reported how the news had landed in East Pakistan, which was "seriously antagonized by 'raw deal' to 'their boy' Suhrawardy." [[20]](https://history.state.gov/historicaldocuments/frus1955-57v08/d223)
+
+There had been warning signs. In May 1957, the US embassy reported that Mirza had spoken of imposing President's rule, meaning direct rule from the centre, on East Pakistan. It suggested telling him that Washington hoped representative government would continue. The State Department shared the concern but declined, saying it was "reluctant" to do anything that might look like interference in Pakistan's internal politics. [[28]](https://history.state.gov/historicaldocuments/frus1955-57v08/d220)
 
 ## 5. The case for caution
 
@@ -126,9 +136,9 @@ Six days later, Mujib stood up in Dhaka and spoke about 1954.
 
 There is one large difference between the three stories. Huq governed for eight weeks and Suhrawardy for thirteen months. Mujib, with the strongest mandate of all, was never allowed to begin. On the night of 25 March, the army moved against East Pakistan, and the war that created Bangladesh followed.
 
-It would be wrong to say that 1954 and 1957 made that war inevitable. Years of economic inequality, the struggle over language and a decade of military rule all lay in between. And Mujib did not mention Suhrawardy's fall in the speech. But the Ramna Racecourse, where he gave it, was later renamed Suhrawardy Udyan, after the prime minister who was never allowed his vote.
+It would be wrong to say that 1954 and 1957 made that war inevitable. Years of economic inequality, the struggle over language and a decade of military rule all lay in between.
 
-But those two dismissals had taught a lesson. Winning an election in Pakistan was one thing. Being allowed to keep what you had won was another. By 1971, Bengalis had tried the ballot box, the coalition and the constitution. Each time, someone in the West had the last word.
+But those two dismissals had taught a lesson. Winning an election in Pakistan was one thing. Being allowed to keep what you had won was another. By 1970, Bengalis had tried the ballot box, the coalition and the constitution. Each time, someone in the West had the last word.
 
 In 1954, Sherman Kent warned that rule from Karachi could strengthen separatist tendencies in East Bengal. Seventeen years later, those tendencies had become a struggle for independence.
 
@@ -193,5 +203,7 @@ Numbers in the text refer to this list. FRUS is *Foreign Relations of the United
 [26] Ayub Khan, *Diaries*, entry for 14 January 1971.
 
 [27] CIA, Intelligence Memorandum, "East Pakistan: An Independent Nation?", 1 March 1971. [Read the document](https://www.cia.gov/readingroom/document/cia-rdp85t00875r001100100029-4)
+
+[28] Telegram 3052, Chargé Gardiner to the Department of State, 9 May 1957, with the Department's reply of 23 May in note 4. FRUS 1955–1957, Vol. VIII, Document 220. [Read the document](https://history.state.gov/historicaldocuments/frus1955-57v08/d220)
 
 *Accounts of these events differ on details such as seat totals and the number killed at Adamjee. Where they do, approximate figures are used.*

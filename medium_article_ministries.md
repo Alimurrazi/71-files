@@ -98,11 +98,11 @@ The Americans, this time, lost a man they liked. Their ambassador, James Langley
 
 It would be easy to turn these two stories into one: the West removes every Bengali who gains power. The truth is less tidy.
 
-The prime minister who dismissed Huq, Mohammad Ali Bogra, was himself a Bengali. Huq had handed his enemies their ammunition, and his own ally Suhrawardy faulted his Calcutta speech. [3] Suhrawardy led a fragile coalition and picked a fight with the partners who kept him in office. West Pakistani politicians fell quickly as well: his successor, I. I. Chundrigar, lasted about two months.
+Huq had handed his enemies their ammunition, and his own ally Suhrawardy faulted his Calcutta speech. [3] Suhrawardy led a fragile coalition and picked a fight with the partners who kept him in office. West Pakistani politicians fell quickly as well: his successor, I. I. Chundrigar, lasted about two months.
 
-So this was not simply East against West. It was also a small circle of officials, generals and politicians who treated elected governments as temporary.
+So this was not simply East against West. It was also a small circle of officials, generals and politicians who trusted their own choice over the voters'. Huq and Suhrawardy both had real problems, but neither was removed by a vote.
 
-But seen from Dhaka, that distinction offered little comfort. The circle was centred in the West, and the army it relied on was overwhelmingly West Pakistani. A Bengali could join it, as Bogra did, or be useful to it. What the record seemed to show was that a Bengali leader could not hold power against its wishes, however many votes stood behind him.
+But seen from Dhaka, that distinction offered little comfort. The circle was centred in the West, and the army it relied on was overwhelmingly West Pakistani. A Bengali could join it, or be useful to it. What the record seemed to show was that a Bengali leader could not hold power against its wishes, however many votes stood behind him.
 
 ## 6. 1970: the same question again
 

@@ -1,0 +1,57 @@
+IMAGE CREDITS (licences read from Wikimedia Commons, 23 December 2026)
+
+USED IN THE ARTICLE
+0-lead-refugee-camp.jpg
+  Caption: Refugees from East Pakistan in the Salt Lake camp, Calcutta, 1971.
+  Credit: Heinz Baumann / ETH-Bibliothek Zurich, Bildarchiv / Com_L20-0933-0006-0001 / CC BY-SA 4.0
+  Link: https://commons.wikimedia.org/wiki/File:Com_L20-0933-0006-0001.jpg
+  Licence: https://creativecommons.org/licenses/by-sa/4.0
+  Note: the file page has an unreliable automatic date (1970). A sister photo is described as 1971.
+1-president-brief-26-march.png, 2-kissinger-tilt-4-december.png, 3-200000-deaths-june.png, 4-cia-map-november.png
+  Credit: CIA Reading Room (declassified US government documents)
+5-refugee-chart.png
+  Own chart from the refugee counts in the declassified files
+6-nixon-yahya-1970.png (cropped)
+  Caption: Yahya Khan and Richard Nixon in the Oval Office, 25 October 1970, five months before the crackdown.
+  Credit: Oliver F. Atkins / White House Photo Office / US National Archives (NAID 194693). Public domain.
+  Link: https://commons.wikimedia.org/wiki/File:President_Nixon_meets_with_President_of_Pakistan_Yahya_Khan_-_NARA_-_194693.tif
+7-rayerbazar-memorial.jpg
+  Caption: The Martyred Intellectuals Memorial at Rayerbazar, Dhaka.
+  Credit: Maruf Hossain / Wikimedia Commons / CC BY-SA 4.0
+  Link: https://commons.wikimedia.org/wiki/File:Martyred_Intellectuals_Memorial_Rayerbazar.jpg
+  Licence: https://creativecommons.org/licenses/by-sa/4.0
+
+SPARE IMAGES
+alt-refugee-crowd.jpg
+  Refugee camp, Salt Lake, Calcutta, 1971. Heinz Baumann / ETH-Bibliothek Zurich, Bildarchiv / Com_L20-0933-0006-0003 / CC BY-SA 4.0
+  Link: https://commons.wikimedia.org/wiki/File:Com_L20-0933-0006-0003.jpg
+alt-blood-telegram.png
+  The dissent telegram from Dacca, 6 April 1971. US Department of State, via National Security Archive / Wikimedia Commons. Public domain.
+  Link: https://commons.wikimedia.org/wiki/File:Blood_telegram.png
+alt-nixon-kissinger-august-1971.jpg
+  Nixon and Kissinger on the White House lawn, 10 August 1971. Oliver F. Atkins / US National Archives (NAID 194731). Public domain.
+  Link: https://commons.wikimedia.org/wiki/File:President_Nixon_walking_with_Kissinger_on_south_lawn_of_the_White_House_-_NARA_-_194731.tif
+
+ADDED LATER (now used in the articles)
+8-dissent-telegram.png (cropped) - both versions
+  US Department of State, 6 April 1971, via National Security Archive / Wikimedia Commons. Public domain.
+  Link: https://commons.wikimedia.org/wiki/File:Blood_telegram.png
+9-nixon-kissinger-august-1971.jpg (cropped) - both versions
+  Oliver F. Atkins / US National Archives (NAID 194731). Public domain.
+10-nixon-gandhi-november-1971.jpg (cropped) - full version
+  Robert L. Knudsen / US National Archives (NAID 194389). Public domain.
+  Link: https://commons.wikimedia.org/wiki/File:Arrival_ceremony_for_Prime_Minister_Indira_Gandhi_-_NARA_-_194389.tif
+11-refugee-crowd.jpg - full version (same picture as alt-refugee-crowd.jpg)
+  Heinz Baumann / ETH-Bibliothek Zurich, Bildarchiv / Com_L20-0933-0006-0003 / CC BY-SA 4.0
+12-jagannath-hall-memorial.jpg - both versions
+  Pritam Saha / Wikimedia Commons / CC BY-SA 4.0
+  Link: https://commons.wikimedia.org/wiki/File:Martyr%27s_Grave_In_Front_of_Jagannath_Hall_(DU).JPG
+
+SHORT VERSION ONLY
+5b-refugee-chart-new-title.png - own chart, replaces 5-refugee-chart.png
+8b-dissent-telegram-key-lines.png - closer crop of the dissent telegram, replaces 8-dissent-telegram.png. Same credit; link to the full page:
+  https://commons.wikimedia.org/wiki/File:Blood_telegram.png
+13-liberation-war-museum-remains.jpg - short version (shows human remains)
+  Caption: Remains of victims of 1971, with ammunition boxes, at the Liberation War Museum, Dhaka. (Do not caption it as Rayerbazar.)
+  Credit: Adam Jones / Wikimedia Commons / CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  Link: https://commons.wikimedia.org/wiki/File:Human_Remains_and_War_Materiel_from_1971_Genocide_-_Liberation_War_Museum_-_Dhaka_-_Bangladesh_(12826731774).jpg

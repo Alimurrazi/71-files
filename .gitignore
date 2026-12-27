@@ -2,3 +2,9 @@
 CIA-Pakistan-pre-1975/**/*.pdf
 war_tribunal/**/*.pdf
 war_tribunal/**/*.txt
+
+# Foreign reports on 1971: only index.csv and README.md go to GitHub
+foreign-reports-1971/**
+!foreign-reports-1971/**/
+!foreign-reports-1971/index.csv
+!foreign-reports-1971/README.md

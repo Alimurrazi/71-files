@@ -9,7 +9,7 @@ All Urdu passages are my own reading. **An Urdu reader must check them before th
 - **ICT-2** = judgment, *Chief Prosecutor v Ashrafuzzaman Khan & Chowdhury Mueen Uddin*, ICT-BD Case 01 of 2013, 3 Nov 2013. Cited by paragraph. `Tribunal-2/Judgments/6. Ashrafuzzaman Khan and Chowdhury Mueen Uddin.pdf` [TEXT]. Bangla quotations in it did not extract; pp. 16-20 (legal argument) not read closely.
 - **Nizami judgment** = `Tribunal-1/Judgments/29. Motiur Rahman Nizami.pdf` [TEXT, relevant parts only]
 - **HRC** = Hamoodur Rahman Commission, supplementary report. `Hamoodur-Rahman-Commission-Supplementary-Report.pdf`, a retyped copy from [Dunya News](https://img.dunyanews.tv/images/docss/hamoodur_rahman_commission_report.pdf) [TEXT]
-- **ICJ** = International Commission of Jurists Secretariat, *The Events in East Pakistan, 1971* (Geneva, 1972). [PDF](https://www.icj.org/wp-content/uploads/1972/06/Bangladesh-events-East-Pakistan-1971-thematic-report-1972-eng.pdf), PDF pages [TEXT]. Not saved in the project. `ICJ-Review-8-1972-eng.pdf` is a different publication and lacks the Al-Badr passage.
+- **ICJ** = International Commission of Jurists Secretariat, *The Events in East Pakistan, 1971* (Geneva, 1972). [PDF](https://www.icj.org/wp-content/uploads/1972/06/Bangladesh-events-East-Pakistan-1971-thematic-report-1972-eng.pdf), PDF pages [TEXT]; **printed pages are one higher**. Copy in `foreign-reports-1971/independent/`. `ICJ-Review-8-1972-eng.pdf` is a different publication and lacks the Al-Badr passage.
 - **NYT** = three articles saved as `.txt` in `war_tribunal/`: 19 Dec 1971, 22 Dec 1971 (AP), 3 Jan 1972 (Butterfield) [OCR]
 - **Sunday Times**, 19 Dec 1971, "Dacca Murders Exposed". [Transcription](https://songramernotebook.com/archives/496242) [PAGE]
 - **Farman Ali** = *How Pakistan Got Divided* (OUP, 2017 ed.), printed pages. `how-pakistan-got-divided.pdf` [OCR]
@@ -40,7 +40,7 @@ All Urdu passages are my own reading. **An Urdu reader must check them before th
 | Intellectuals were abducted in Dhaka and killed, about 10-15 Dec 1971 | Confirmed | ICT-2 passim; the defence did not dispute it (164, 434); ICJ 43-44; NYT |
 | Bodies were found at Rayer Bazar and Mirpur | Confirmed | ICT-2 123, 144, 158, 369; Sunday Times (reporter saw 35 bodies) |
 | Some victims were held and tortured at the Physical Training Institute, Mohammadpur | Confirmed | Survivor, ICT-2 207-209; NYT 3 Jan; ICJ 44 |
-| Total killed | Disputed | ICJ: some hundreds to 2,000, "impossible to assess"; NYT 19 Dec: at least 125 bodies, about 300 seized; Sunday Times: more than 50, up to 150 |
+| Total killed | Disputed | ICJ: some hundreds to 2,000, "impossible to assess"; NYT 19 Dec: at least 125 bodies, about 300 seized; Sunday Times: more than 50, up to 150. British post in Dhaka, 18 Dec: 150 is "probably an over estimate but Robson (BBC) says he personally saw at least 40" (FCO 37/897, Tel. 725, quoted in Debnath 69; original not seen) |
 
 - The trial covered 18 victims only. The Sunday Times names others, including three brothers of Abdul Malik and a scientist, apparently Dr Aminuddin.
 - **Keep separate:** the ICJ also describes ten university teachers killed in the March 1971 crackdown (PDF p. 27).
@@ -158,6 +158,7 @@ The rest of this section covers the first two men. State-appointed lawyers calle
 Do not count these as separate confirmations:
 - **ICJ and NYT:** the janitor quotation and the "action section" wording are nearly identical.
 - **Protichinta's 18 December cable and NYT, 19 December:** closely matching details.
+- **"At least 125" bodies, NYT 19 December and British Tel. 929 of 18 December** (FCO 26/845, quoted in Debnath 69): very probably the same journalists' pool report. Count once. See [british_files_1971.md](british_files_1971.md), section 6.
 - **Press reports on the two men:** these lead back mainly to Khaleque, the driver and the diary.
 - **Urdu web articles and Khalid:** the articles on how Al-Badr was formed draw mainly on his book (section 10). They are not separate confirmation of it.
 

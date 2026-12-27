@@ -21,10 +21,10 @@ Urdu translations are Claude's. **They need checking by a reader before being qu
 
 ## Short answer
 - **Azam told Farman Ali on 28 March 1971 that nearly all those killed were innocent**, by Murad's account.
-- **The provincial council did set a policy in April:** no partnership with the army and no endorsement of its action, but cooperation to protect Pakistan's integrity.
-- **Murad asked the army to train Jamaat men**, and party funds paid for the first group.
-- **Murad opposed forming Al-Badr under the army**, then cooperated fully once it existed.
-- **Murad opposed the by-elections and the two ministries**, and lost both arguments.
+- **The provincial council did set a policy, at an undated meeting after the first week of April:** no partnership with the army and no endorsement of its action, but cooperation to protect Pakistan's integrity.
+- **Farman Ali offered military training; Murad accepted and asked for it to be arranged**, and party funds paid for the first group.
+- **Murad was not in favour of forming Al-Badr in that shape** and was not consulted. After it was formed, Murad cooperated fully **with the student wing** and gave help.
+- **Murad argued against the by-elections and lost**, and did not favour the two ministries. Murad then withdrew from most party activity (514-515).
 - **The chapter does not mention the killing of the intellectuals.**
 
 ## 1. The crackdown, and the meeting of 28 March
@@ -39,7 +39,7 @@ Urdu translations are Claude's. **They need checking by a reader before being qu
 
 **Use with care (see below):** if right, this puts Azam's knowledge of army killings nine days before the reported meeting with Tikka Khan on 6 April. It is about the **army**, not the Razakars or Al-Badr, which did not yet exist.
 
-**Azam's memoir does not confirm it either.** It omits any meeting on 28 March and describes similar questions put to Tikka Khan on 4 April, without Murad. **Treat the date and Murad's presence as doubtful.** See [azam_jibone_ja_dekhlam_3.md](azam_jibone_ja_dekhlam_3.md).
+**Azam's memoir does not confirm it either.** It omits any meeting on 28 March and describes similar questions put to Tikka Khan on 4 April, without Murad. It describes the days before as waiting and watching (135-137), and reads as though Azam first got to know Farman Ali on 4 April (139). **Treat the date and Murad's presence as doubtful.** See [azam_jibone_ja_dekhlam_3.md](azam_jibone_ja_dekhlam_3.md).
 
 **Farman Ali does not confirm it.** *How Pakistan Got Divided* (`../how-pakistan-got-divided.pdf`, printed pages, PDF = printed + 28) was searched in full and pp. 98-121 read. The text layer is OCR, so a garbled name could be missed.
 - It does not mention the 28 March meeting or any protest by Azam, and Murad's name was not found.
@@ -50,11 +50,11 @@ Urdu translations are Claude's. **They need checking by a reader before being qu
 ## 2. Did the party take a formal decision?
 - First week of April: provincial council and district heads meet; Murad and Azam report on the talks (503) [CHECKED].
 - They meet Farman Ali again and warn that "blind" army action is dangerous (503) [CHECKED].
-- **A further council meeting sets the policy** (503) [CHECKED]:
+- **A further council meeting, undated, sets the policy** (503) [CHECKED]:
   - Jamaat will not be the army's partner, politically or in military operations.
   - It will give whatever cooperation is needed to protect Pakistan's integrity.
   - It will not endorse the military action, which has no political or legal justification.
-- Three courses were weighed: join the rebellion, stay neutral, or back the army with eyes shut. **Neutrality was rejected as help to the rebellion in practice.** Limited, conditional steps towards the third were allowed (503-504) [CHECKED].
+- Three courses were weighed: join the rebellion, stay neutral, or back the army with eyes shut. **Neutrality was rejected as help to the rebellion in practice.** Limited, conditional steps towards the third were allowed, so the policy was a restricted form of siding with the army (503-504) [CHECKED].
 
 **Against Razzaq:** Razzaq says the council had resolved to support neither side and that support followed "without a formal decision" (see [jamaat_own_account.md](jamaat_own_account.md), section 2). Murad says there was a decision, and that it was not neutral. Neither gives a document.
 
@@ -66,7 +66,7 @@ Urdu translations are Claude's. **They need checking by a reader before being qu
 - Murad says the scheme in mind was not the kind that came later (506) [CHECKED].
 
 ## 4. Al-Badr
-**Why Murad opposed it (511-512) [CHECKED]**
+**Why Murad was not in favour (511-512) [CHECKED]**
 - Not in favour of forming it "in this shape".
 - A regular army would not give volunteers' views the weight the students imagined.
 - After the army's conduct, how could anyone's heart agree to side with it?
@@ -94,16 +94,17 @@ Urdu translations are Claude's. **They need checking by a reader before being qu
 ## 5. By-elections and ministers
 - The council that decided to contest the by-elections included Mian Tufail Muhammad. Murad argued that they rested on deceit and the seizing of others' rights (513-514) [CHECKED].
 - Taking part was wrong politically and morally (514) [CHECKED].
-- **Two ministries went to Jamaat:** Abbas Ali Khan (education) and Abul Kalam Muhammad Yusuf (revenue). Murad was against this too, but helped and attended official meetings on the party's instruction (514) [CHECKED].
+- **Two ministries went to Jamaat:** Abbas Ali Khan (education) and Abul Kalam Muhammad Yusuf (revenue). Murad was not in favour of this either, but helped and attended official meetings on the party's instruction (514) [CHECKED].
+- **The ministries were "the last thing" that made Murad step back** from active work, keeping only basic organisational duties (514-515) [CHECKED].
 - This supports the newspapers' two ministers, not Nasr's four.
 
 ## 6. Losses
 - Shah Jamal Chowdhury, head of the student wing in Dhaka, and Abdus Salam, its head in Faridpur, vanished after a meeting. Intelligence officers told Murad the army had arrested and shot them (506-507) [CHECKED]. This adds detail to Khalid 457, but the source is again Murad.
 
 ## 7. Avoid
-"Murad opposed Al-Badr" without adding the later cooperation; "Al-Badr protected civilians"; "Jamaat's council voted to support the army"; "Jamaat's council stayed neutral"; "Azam protested in public in March 1971".
+"Murad opposed Al-Badr" without adding the later cooperation; "Murad cooperated with Al-Badr" (the text says with the student wing); "training was Murad's idea"; "Al-Badr protected civilians"; "Jamaat's council voted to support the army"; "Jamaat's council stayed neutral"; "Azam protested in public in March 1971".
 
 ## 8. To check next
-1. An Urdu reader for *Lamhat* 498-506 and 511-514.
+1. An Urdu reader for *Lamhat* 498-506 and 511-515, above all 503, 505 and 513. A second Claude session re-read these pages on 27 December 2026; that is not a reader's check.
 2. Chapters 12 and 13 (printed 413-482): meetings with Mujib and Yahya, and the 1970 election.
 3. ~~Farman Ali's own book for any mention of the 28 March meeting.~~ Checked 27 December 2026: not mentioned. See section 1.

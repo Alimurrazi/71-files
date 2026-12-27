@@ -26,7 +26,7 @@ Urdu translations are Claude's. **An Urdu reader must check them before they are
 
 > ملک میں کوئی نیم فوجی تنظیم نہ ہو، مگر مودودی پارٹی نے مشرقی پاکستان میں "بدر" کے نام سے ایسی تنظیم قائم کر رکھی ہے
 
-"[The government says] there should be no semi-military organisation in the country, but the Maududi party has set up such an organisation in East Pakistan under the name 'Badr'." There were already general complaints that they acted against their opponents, and it was not known why the government did nothing.
+"[The government says] there should be no semi-military organisation in the country, but the Maududi party has set up such an organisation in East Pakistan under the name 'Badr'." People already had general complaints that "they" acted against their opponents, and it was not known why the government did nothing. **"They" is most naturally the Maududi party, not Badr.**
 
 - **The word printed is "Badr", not "Al-Badr".** The meaning is clear from the context.
 - **Limits:** a rival's charge. It names no incident and does not mention killing. Nothing shows that Azam read it.
@@ -37,13 +37,13 @@ Urdu translations are Claude's. **An Urdu reader must check them before they are
 
 | Point | Page |
 |---|---|
-| Offered the police chief 10,000 Razakars from JUI if needed | 35 |
+| Offered the police chief 10,000 Razakars from JUI if recruits were needed; he said JUI would be told when they were | 35 |
 | Religious-school students were serving in the Razakars and the Mujahid Force; 600 trained in Sylhet alone | 36 |
 | Over 6,000 men had joined the Mujahid Force through JUI's efforts | 36 |
 | 5,000 students of named religious schools were fighting under army supervision | 36 |
 | Asked Governor Malik to arm "sincere" villagers. Malik agreed | 36 |
-| **Peace Committee office-holders were passing over other parties out of political revenge.** Asked for equal party shares, so that no party could use the committees against others. **No party is named** | 36 |
-| Over 600 religious scholars and students killed by "miscreants"; 26 scholars in Mymensingh | 36 |
+| **Peace Committee office-holders were passing over other parties out of political revenge [word unclear] and hostility.** The print looks like *intizam* (management), probably a misprint for *intiqam* (revenge). Asked for equal party shares, so that no party could use the committees against others. **No party is named** | 36 |
+| Over 600 religious scholars and students said to be victims of "miscreants'" savagery, not all clearly killed; 26 scholars said to be killed in Mymensingh | 36 |
 
 - These are a party's own claims, made to show its loyalty. None has been checked elsewhere.
 - **The Mujahid Force was not the same as the Razakars.** Keep the two apart.
@@ -65,8 +65,8 @@ The passages on the cabinet and by-elections do not name Jamaat. It held two min
 - **No mention of "Badr" or of the killing of the intellectuals was seen in this issue.**
 
 ## 5. Avoid
-"JUI opposed the Razakars"; "JUI exposed Al-Badr's killings"; "Hazarvi accused Al-Badr of murder"; "over 600 scholars were killed", as fact.
+"JUI opposed the Razakars"; "JUI exposed Al-Badr's killings"; "Hazarvi accused Al-Badr of murder"; "over 600 scholars were killed" (the text says victims); "people complained about Badr".
 
 ## 6. To check next
-1. An Urdu reader for 22 October p. 7 and 8 October p. 36.
+1. An Urdu reader for 22 October p. 7 and 8 October p. 36. A second Claude session re-read these pages on 27 December 2026; that is not a reader's check.
 2. Unread issues: 23 April, 16 July, and the other scans on archive.org, above all April to August and 17 September, 1 October and 3 November.

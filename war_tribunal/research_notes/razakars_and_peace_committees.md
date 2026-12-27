@@ -72,7 +72,7 @@ The ordinance itself has not been read.
 **Pointing to a mixed force**
 - Biharis, and Bengalis from parties such as the Muslim League and Jamaat (NYT, 14 July, in Idris 45-46) [CHECKED].
 - "Mainly consisting of ex-Biharis and loyal East Pakistanis" (Niazi 86) [CHECKED]. "Mostly pro-Pakistani Bengalees" (Siraj Master 121) [CHECKED].
-- **JUI, a rival religious party, supplied men too.** It said in October 1971 that religious-school students were serving in the Razakars, and offered 10,000 more ([tarjuman_e_islam_1971.md](tarjuman_e_islam_1971.md), section 2) [CHECKED].
+- **JUI, a rival religious party, supplied men too.** It said in October 1971 that religious-school students were serving in the Razakars, and offered 10,000 if recruits were needed ([tarjuman_e_islam_1971.md](tarjuman_e_islam_1971.md), section 2) [CHECKED].
 - "Drawn from the poorer and more criminal classes" (*Guardian*, [29 October](https://songramernotebook.com/archives/467081)) [TRANSCRIPT].
 
 **Al-Badr and Al-Shams:** Niazi calls them two wings of the Razakars, with educated students in Al-Badr (78) [CHECKED]. A.R. Siddiqi calls both "mainly Biharis" ([transcript](https://songramernotebook.com/archives/371676)), which conflicts with nearly every other source on Al-Badr. The Jamaat side's account of Al-Badr is in [jamaat_own_account.md](jamaat_own_account.md).
@@ -102,9 +102,9 @@ Salik was the army's press officer in Dhaka. *Witness to Surrender* (1977), read
 | 31 July | *Economist*: many are "simply local thugs"; charges dropped for some who joined | [TRANSCRIPT] |
 | **4 September** | **Bhutto, in the Karachi Urdu daily *Azad*, accuses "armed Razakars of the Jamat-e-Islam" of killing leftists** | *Hindustan Standard*, [7 Sept](https://songramernotebook.com/archives/4164), from the Indian agency UNI [TRANSCRIPT] |
 | 23 September | NYT: Razakars fired on a market, killing six | [AGENT] |
-| **10 October** | **Meraj Mohammad Khan of the PPP: Jamaat is "indulging in wholesale massacre of political opponents, for which they are using their Razakars"** | *Hindustan Standard*, [12 Oct](https://songramernotebook.com/archives/465713), citing Reuter [TRANSCRIPT]. The exact day is inferred |
+| **10 October** | **Meraj Mohammad Khan, the PPP's Karachi secretary, named Jamaat, in Reuter's words, "of indulging in wholesale massacre of political opponents for which they are using their Razakars"** | *Hindustan Standard*, [12 Oct](https://songramernotebook.com/archives/465713), citing Reuter [TRANSCRIPT]. Reuter's dispatch, Karachi, 11 Oct, is reprinted in *Bangla Desh Documents* II, 48 [CHECKED]; it gives the day as 10 October. **The sentence is Reuter's summary, not a direct quotation of him** |
 | 20 October | US consulate, Dhaka: "persisting reports atrocities", "principally army or Razakars" | [FRUS XI, 170](https://history.state.gov/historicaldocuments/frus1969-76v11/d170) [CHECKED]. Not public then |
-| **22 October** | **JUI's Hazarvi: "the Maududi party" has a semi-military body named "Badr" in the East; general complaints that it acts against opponents.** No killing alleged | *Tarjuman-e-Islam*, Lahore, p. 7 [CHECKED], original scan. See [tarjuman_e_islam_1971.md](tarjuman_e_islam_1971.md) |
+| **22 October** | **JUI's Hazarvi: "the Maududi party" has a semi-military body named "Badr" in the East; people already had general complaints that the party's people acted against opponents.** No killing alleged | *Tarjuman-e-Islam*, Lahore, p. 7 [CHECKED], original scan. See [tarjuman_e_islam_1971.md](tarjuman_e_islam_1971.md) |
 | 27 October | *Telegraph*: about 50 civilians killed in Dhaka by army, police and Razakars | [TRANSCRIPT](https://songramernotebook.com/archives/466834) |
 | 29 October | *Guardian*: 21 Hindus (nine and twelve) said killed by Razakars in two villages in a week. Also says such killing had become less frequent | [TRANSCRIPT] |
 | 5 November | US official Maurice Williams: "openly pillaging and terrorizing villagers without apparent restraint from the Army" | FRUS E-7, 152 [CHECKED]. Not public then |

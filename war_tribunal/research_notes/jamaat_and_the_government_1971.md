@@ -146,7 +146,7 @@ In September 1971 he had said that Jamaat sent people into the force. Both can b
 2. **Papers of 2-4 December 1971** for his Rawalpindi remarks on Nurul Amin.
 3. **Kalim Bahadur (1977), p. 133**, for who went to Europe and the Arab world.
 4. **Khalil Hamidi**, Jamaat's Arabic specialist: his travel memoir *Tahriki Safar ki Dastan* (Lahore, 1989), listed by Nasr, may cover the Arab mission. Not seen.
-5. **Azam's memoir**, *Jibone Ja Dekhlam*, volume 3, said to cover events to the end of 1971.
+5. ~~**Azam's memoir**, *Jibone Ja Dekhlam*, volume 3.~~ Read in part: [azam_jibone_ja_dekhlam_3.md](azam_jibone_ja_dekhlam_3.md).
 6. The original of the "must come from Jamaat" quote.
 7. **For section 5:** the October 1971 statements against Al-Badr in *Dihqan* (11th), *Nawa-i-Waqt* (14th) and *Nusrat* (24th), listed in [urdu_sources_1971.md](urdu_sources_1971.md); Bhutto's statement and Azam's reply of 13 October in a 1971 paper; the *Naya Diganta* original.
 8. **Trial criticism and Azam's appeal:** done, see [tribunal_reliability.md](tribunal_reliability.md). His appeal was never decided, so attribute the Tribunal's conclusions to it.

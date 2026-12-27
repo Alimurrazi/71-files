@@ -111,5 +111,5 @@ Urdu and Bangla translations are Claude's. **They need checking by a reader befo
 1. Razzaq's book itself: the council chapters.
 2. *Ittefaq*, 15 March 1971, for the student wing's resolution.
 3. ~~Khurram Murad's memoir *Lamhat*.~~ Chapter on 1971 read 27 December 2026: [murad_lamhat_memoir.md](murad_lamhat_memoir.md).
-4. Azam's *Jibone Ja Dekhlam*, volume 3. No readable copy found.
+4. ~~Azam's *Jibone Ja Dekhlam*, volume 3.~~ Found; most 1971 pages read 27 December 2026: [azam_jibone_ja_dekhlam_3.md](azam_jibone_ja_dekhlam_3.md).
 5. Readers for the Urdu (Khalid 161-170, 180-185, 457, 465-468) and Bangla (Azam 1988, 11-20).

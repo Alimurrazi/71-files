@@ -37,7 +37,9 @@ Urdu translations are Claude's. **They need checking by a reader before being qu
 | 501-502 | Azam raises the burning and the punishment of civilians. Farman Ali says the army must sometimes light fires to end trouble. **Azam answers that nearly all those killed were innocent** | [CHECKED] |
 | 510 | Army action "very cruel and inhuman". Murad told Farman Ali that incidents like My Lai were happening and nobody was being punished | [CHECKED] |
 
-**Use:** this puts Azam's knowledge of army killings nine days before the reported meeting with Tikka Khan on 6 April. It is about the **army**, not the Razakars or Al-Badr, which did not yet exist.
+**Use with care (see below):** if right, this puts Azam's knowledge of army killings nine days before the reported meeting with Tikka Khan on 6 April. It is about the **army**, not the Razakars or Al-Badr, which did not yet exist.
+
+**Azam's memoir does not confirm it either.** It omits any meeting on 28 March and describes similar questions put to Tikka Khan on 4 April, without Murad. **Treat the date and Murad's presence as doubtful.** See [azam_jibone_ja_dekhlam_3.md](azam_jibone_ja_dekhlam_3.md).
 
 **Farman Ali does not confirm it.** *How Pakistan Got Divided* (`../how-pakistan-got-divided.pdf`, printed pages, PDF = printed + 28) was searched in full and pp. 98-121 read. The text layer is OCR, so a garbled name could be missed.
 - It does not mention the 28 March meeting or any protest by Azam, and Murad's name was not found.

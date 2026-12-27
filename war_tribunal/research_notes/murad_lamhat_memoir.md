@@ -39,6 +39,12 @@ Urdu translations are Claude's. **They need checking by a reader before being qu
 
 **Use:** this puts Azam's knowledge of army killings nine days before the reported meeting with Tikka Khan on 6 April. It is about the **army**, not the Razakars or Al-Badr, which did not yet exist.
 
+**Farman Ali does not confirm it.** *How Pakistan Got Divided* (`../how-pakistan-got-divided.pdf`, printed pages, PDF = printed + 28) was searched in full and pp. 98-121 read. The text layer is OCR, so a garbled name could be missed.
+- It does not mention the 28 March meeting or any protest by Azam, and Murad's name was not found.
+- **Closest passage (115) [CHECKED]:** "after two days of military duty" he returned to civil affairs and contacted Azam and other leaders, who met Tikka Khan and agreed to a press statement and peace committees. "They were truly loyal Pakistanis." No date is given.
+- A meeting around 28 March is therefore plausible, but **the protest rests on Murad alone**.
+- The silence is not disproof: Farman Ali was defending his own record. He says all the students killed "were carrying arms" (106), but also admits extrajudicial killings by soldiers (109) and illegal detention and executions by Field Intelligence units (120) [CHECKED].
+
 ## 2. Did the party take a formal decision?
 - First week of April: provincial council and district heads meet; Murad and Azam report on the talks (503) [CHECKED].
 - They meet Farman Ali again and warn that "blind" army action is dangerous (503) [CHECKED].
@@ -98,4 +104,4 @@ Urdu translations are Claude's. **They need checking by a reader before being qu
 ## 8. To check next
 1. An Urdu reader for *Lamhat* 498-506 and 511-514.
 2. Chapters 12 and 13 (printed 413-482): meetings with Mujib and Yahya, and the 1970 election.
-3. Farman Ali's own book for any mention of the 28 March meeting.
+3. ~~Farman Ali's own book for any mention of the 28 March meeting.~~ Checked 27 December 2026: not mentioned. See section 1.

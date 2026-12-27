@@ -72,6 +72,7 @@ The ordinance itself has not been read.
 **Pointing to a mixed force**
 - Biharis, and Bengalis from parties such as the Muslim League and Jamaat (NYT, 14 July, in Idris 45-46) [CHECKED].
 - "Mainly consisting of ex-Biharis and loyal East Pakistanis" (Niazi 86) [CHECKED]. "Mostly pro-Pakistani Bengalees" (Siraj Master 121) [CHECKED].
+- **JUI, a rival religious party, supplied men too.** It said in October 1971 that religious-school students were serving in the Razakars, and offered 10,000 more ([tarjuman_e_islam_1971.md](tarjuman_e_islam_1971.md), section 2) [CHECKED].
 - "Drawn from the poorer and more criminal classes" (*Guardian*, [29 October](https://songramernotebook.com/archives/467081)) [TRANSCRIPT].
 
 **Al-Badr and Al-Shams:** Niazi calls them two wings of the Razakars, with educated students in Al-Badr (78) [CHECKED]. A.R. Siddiqi calls both "mainly Biharis" ([transcript](https://songramernotebook.com/archives/371676)), which conflicts with nearly every other source on Al-Badr. The Jamaat side's account of Al-Badr is in [jamaat_own_account.md](jamaat_own_account.md).
@@ -85,7 +86,14 @@ Salik was the army's press officer in Dhaka. *Witness to Surrender* (1977), read
 - **False information cost lives.** Some informants used the army "to settle old scores". An unnamed "rightist politician" brought a report of rebels across the river from Dhaka. The officer who led the attack told Salik there were none: "Only poor country-folk, mostly women and old men". **Salik does not give the politician's party. Do not link this to Jamaat.**
 - **December:** "300 loyal Razakars (Al-Badr)" were counted among about 5,000 men gathered to defend Dhaka.
 
-**Limits:** Salik uses "Razakars" for Al-Badr too, and never says what share of the force was Jamaat's. The "nominees" line reports a complaint by other West Pakistani politicians.
+**Salik's own Urdu edition**, *Main ne Dhaka Doobte Dekha*, read 27 December 2026 at printed pp. 92-94 and 99-113 [CHECKED]. `../urdu_books/siddiq_salik_main_ne_dhaka_doobte_dekha.pdf`, PDF = printed minus 5 ([scan](https://archive.org/details/MainNeDhakaDoobteDekhaBySiddiqSalik)). Same author, so **not a second source**. Translations are Claude's and need a reader.
+- **The September delegation was from the PPP** (112). It complained of a new force made up of Jamaat **workers**; the English has "nominees". Salik says he carried out Niazi's order on the names.
+- Khalid dates the name Al-Badr to May, so the order probably spread the name rather than created it.
+- The five "rightists", Azam among them, are on p. 101. The unnamed politician and the attack across the river are on pp. 102-103; again no party beyond "right-wing".
+- About 5,000 Razakars or their dependants suffered for cooperating (113).
+- **Razakars were usually sent out with the army and not given tasks of their own** (113). This bears on control (section 6).
+
+**Limits:** Salik uses "Razakars" for Al-Badr too, and never says what share of the force was Jamaat's. The "nominees" line reports a complaint by the PPP, a rival of Jamaat.
 
 ## 5. Abuse reports before 1 December 1971
 | Date | Report | |
@@ -96,6 +104,7 @@ Salik was the army's press officer in Dhaka. *Witness to Surrender* (1977), read
 | 23 September | NYT: Razakars fired on a market, killing six | [AGENT] |
 | **10 October** | **Meraj Mohammad Khan of the PPP: Jamaat is "indulging in wholesale massacre of political opponents, for which they are using their Razakars"** | *Hindustan Standard*, [12 Oct](https://songramernotebook.com/archives/465713), citing Reuter [TRANSCRIPT]. The exact day is inferred |
 | 20 October | US consulate, Dhaka: "persisting reports atrocities", "principally army or Razakars" | [FRUS XI, 170](https://history.state.gov/historicaldocuments/frus1969-76v11/d170) [CHECKED]. Not public then |
+| **22 October** | **JUI's Hazarvi: "the Maududi party" has a semi-military body named "Badr" in the East; general complaints that it acts against opponents.** No killing alleged | *Tarjuman-e-Islam*, Lahore, p. 7 [CHECKED], original scan. See [tarjuman_e_islam_1971.md](tarjuman_e_islam_1971.md) |
 | 27 October | *Telegraph*: about 50 civilians killed in Dhaka by army, police and Razakars | [TRANSCRIPT](https://songramernotebook.com/archives/466834) |
 | 29 October | *Guardian*: 21 Hindus (nine and twelve) said killed by Razakars in two villages in a week. Also says such killing had become less frequent | [TRANSCRIPT] |
 | 5 November | US official Maurice Williams: "openly pillaging and terrorizing villagers without apparent restraint from the Army" | FRUS E-7, 152 [CHECKED]. Not public then |
@@ -110,7 +119,7 @@ Salik was the army's press officer in Dhaka. *Witness to Surrender* (1977), read
 | Voice | View | Source |
 |---|---|---|
 | Niazi | Separate directorate; about sixty officers as group commanders; used where the army could "control and utilize them" | 78 [CHECKED] |
-| Farman Ali | "A magnificent job, by and large". A tour by Jamaat's Maulana Tufail "resulted in the support of al-Shams and al-Badr Mujahids and the razakars" | 117, 120 [CHECKED] |
+| Farman Ali | "A magnificent job, by and large". A tour by Jamaat's Maulana Tufail "resulted in the support of al-Shams and al-Badr Mujahids and the razakars". See [mian_tufail_july_1971.md](mian_tufail_july_1971.md) | 117, 120 [CHECKED] |
 | Farman Ali, Oct 1971 | Not a disciplined force; no NCOs or officers | FRUS E-7, 152 [CHECKED] |
 | *Sunday Times*, July | "Supposed to be under the orders of local 'peace committees'", chosen by the military | [TRANSCRIPT] |
 | Tribunal, general | "Under Pakistani army command" | Siraj Master 121 [CHECKED] |

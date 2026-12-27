@@ -13,7 +13,7 @@ Companion to [tarjuman_ul_quran_1971.md](tarjuman_ul_quran_1971.md), [tarjuman_u
 
 ## Short answer
 - **1971 issues of *Daily Jasarat*, Jamaat's West Pakistan newspaper, are listed at the National Archives of Pakistan**, including December 1971. None was found online.
-- **Al-Badr was publicly criticised in West Pakistan by October 1971**, according to C. M. Naim (1975). The original issues have not been seen.
+- **Al-Badr was publicly criticised in West Pakistan by October 1971**, according to C. M. Naim (1975). The issues Naim cites have not been seen, but **another original has: *Tarjuman-e-Islam*, 22 October 1971**, found 27 December 2026. See [tarjuman_e_islam_1971.md](tarjuman_e_islam_1971.md).
 - **A 1972 Lahore book already blamed the Mukti Bahini for killing the intellectuals.** It gives no source.
 - **No 1971 Urdu newspaper page opposing the army action was found online.** The best Urdu dissent found from the time is poetry.
 
@@ -123,5 +123,5 @@ It says the Mukti Bahini shot them at the Ramna Race Course after the surrender,
 2. *Nusrat*, 24 October 1971, and *Dihqan*, 11 October 1971: no holding located yet.
 3. Anwer Raza, pp. 164-178 and 195-232: mostly unread.
 4. Independent sources for the Chittagong killings of November 1971 and the "Demra" report.
-5. On archive.org, not opened: *Tarjuman-e-Islam*, 1971 issues (`tarjuman-e-islam-1971..`), and *Al-Fatah*, 29 July-5 August 1971 (`alfath-29-july-to-5-aug-1971`).
+5. *Tarjuman-e-Islam*: eight 1971 issues looked through, see [tarjuman_e_islam_1971.md](tarjuman_e_islam_1971.md). On archive.org, not opened: *Al-Fatah*, 29 July-5 August 1971 (`alfath-29-july-to-5-aug-1971`).
 6. *Azad* (Lahore daily): the likeliest dissenting newspaper. No issues found.

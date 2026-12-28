@@ -8,7 +8,7 @@ Bangla readings are Claude's. **They need checking by a reader before being quot
 ## The source
 - Ghulam Azam, *Jibone Ja Dekhlam*, vol. 3 (1962-1972), Kamiub Prokashon, Dhaka, first published January 2004, 7th printing December 2014. `../jamaat_books/azam_jibone_ja_dekhlam_3_2004_7th_printing_2014.pdf`. Page images only; PDF page = printed page.
 - **Read:** pp. 117-128, 130-159, 186-192, 205-214, 234-255. **Nothing else.**
-- Written in about 2003, over 30 years later, by a man defending his record.
+- Written in about 2003, over 30 years later, by a man defending his record. **Treat it as self-defence, not as an accurate record:** use it for what he claimed, and prefer 1971 reports where they conflict. See [azam_yahya_meetings_1971.md](azam_yahya_meetings_1971.md).
 
 ## Short answer
 - **On 26 March 1971 Azam saw civilians lying dead in Dhaka**, by his own account.

@@ -32,7 +32,43 @@ Details: [foreign_sources_1971_summary.md](foreign_sources_1971_summary.md) and 
 - **Dhaka, first 48 hours:** 2,000-3,000 civilians, "conservative estimates" (MacDermot of the ICJ). Dring reported 7,000. [NOTE]
 - **Hindus:** "overwhelming evidence that Hindus were slaughtered and their houses and villages destroyed simply because they were Hindus". ICJ 57 [OCR]
 - **Policy:** the ICJ calls the atrocities "part of a deliberate policy by a disciplined force". ICJ 37 [OCR]
-- **Total:** 26,000 (the army's own reports); 269,000, range 125,000-505,000 (BMJ survey, resting on 21 reported deaths); 3 million (official, no published count). **They count different things. Do not average them.** [NOTE]
+- **Total:** see the table below.
+
+### Death totals
+**No reliable total exists.** The best-supported statement is about 500,000 to 1 million deaths from all causes, with violent deaths probably in the hundreds of thousands. Longer table with methods: [independent_inquiries_death_toll_1971.md](independent_inquiries_death_toll_1971.md).
+
+**Killed by violence**
+
+| Source | Figure | Weakness |
+|---|---|---|
+| BMJ, 2008 | 269,000 (125,000-505,000) | The only national survey, but it rests on 21 reported war deaths [READ] |
+| Gerlach, 2019, p. 17 | "hundreds of thousands" killed by the army and its helpers | A review of sources, not a count [NOTE] |
+| ICJ, 1972 | Tens of thousands, "probably" hundreds of thousands of Bengalis | A judgment; it calls totals impossible to assess [NOTE] |
+| CIA, 22 September 1971 | 200,000 or more | "really guesses", in the CIA's own words; the war had three months left [NOTE] |
+| HRC | About 26,000 | The accused army's own reports. PDF 33-34 [READ] |
+
+**Deaths from all causes, including hunger and disease**
+
+| Source | Figure | Weakness |
+|---|---|---|
+| Gerlach, 2018 | 500,000 to 1 million | Only the abstract was read |
+| Matlab study, 1976 | Nearly 500,000 | One rural area scaled up to the whole country [NOTE] |
+| PLOS ONE, 2025 | About 563,000 (324,000-802,000) | Refugees in India only; 17 patchy camp reports [READ] |
+
+**Weak or disputed**
+
+| Source | Figure | Problem |
+|---|---|---|
+| Bangladesh government | 3 million | No published count; in print before Mujib returned [NOTE] |
+| M. A. Hasan | 1.2 million, elsewhere 1.8 million | Mass graves multiplied by guesses [NOTE] |
+| R. J. Rummel | 1.5 million | Combines other people's published figures [NOTE] |
+| Sarmila Bose | At least 50,000-100,000, all sides | Selected cases, no sampling [NOTE] |
+
+- **Do not add or average these.** They count different things, and some overlap.
+- **They are not all Bengali deaths.** The BMJ figure does not separate Bengalis, Biharis, fighters and civilians. Gerlach says most of those killed were Bengalis (2019, p. 34, n. 105) [NOTE].
+- **Avoid "independent researchers say 300,000-500,000".** Wikipedia repeats it, but no clear source or method was found.
+
+**Safe wording:** "No reliable count exists. A 2008 survey estimated 269,000 violent deaths, with a range of 125,000 to 505,000. Including hunger and disease, historian Christian Gerlach estimates 500,000 to 1 million. Bangladesh's official figure is 3 million, but no count has been published to support it."
 
 ### Comilla cantonment
 - **Senator Adlai Stevenson III saw mass graves there**, late January or early February 1972: "The bodies were mostly those of civilians, some with their wrists still tied behind their backs." CR 118:2692-93 [OCR]
@@ -191,4 +227,5 @@ Sources: Salil Tripathi, [*Caravan*, November 2014](https://caravanmagazine.in/e
 4. **International Planned Parenthood Federation and Red Cross records**, for clinic numbers and the rescued women.
 5. **A UN or World Bank damage survey from 1972**, for homes destroyed.
 6. **Gerlach's *Conditions of Violence* (2024)**, for Chuknagar and burning.
-7. **Scans of every [OCR] quotation** before it goes into a report.
+7. **Gerlach's 2018 chapter**, "East Pakistan/Bangladesh 1971-1972: How Many Victims, Who, and Why?", in full. It may separate killings from famine deaths.
+8. **Scans of every [OCR] quotation** before it goes into a report.

@@ -15,6 +15,7 @@
 - **Hindus were targeted for being Hindu.** This is the closest parallel to Nazi thinking.
 - **No plan to exterminate all Bengalis was found**, and no single master plan like the Nazi one.
 - **Ayub's diaries show these attitudes at the very top years before the war.**
+- **Officers' memoirs show the same contempt among senior commanders in 1970-71** (section 3).
 
 ---
 
@@ -68,7 +69,7 @@ Ayub was president until March 1969. He was **out of power in 1971** and did not
 - **Do not use as fact:** the same November informant spoke of one young officer who had killed "nearly 14,000 people". This is hearsay and implausible.
 
 ### Did the wider elite think this way?
-**The diaries suggest it was common, but one man's diary cannot prove it.**
+**The diaries suggest it was common, but one man's diary cannot prove it.** The generals' memoirs in section 3 are stronger evidence.
 
 **Evidence that others shared it**
 - The **foreign minister** told him East Pakistanis were "incapable of seeing beyond their nose" (11 April 1967, p. 134).
@@ -86,7 +87,74 @@ Ayub was president until March 1969. He was **out of power in 1971** and did not
 
 ---
 
-## 3. Was it like the Nazis and the Jews?
+## 3. The generals' memoirs: did they think the same way?
+
+**Yes, several did, by their own colleagues' accounts. But the generals who wrote memoirs mostly blame someone else.** All [OCR].
+
+| Short name | Book | Pages used | Who he was |
+|---|---|---|---|
+| **Salik** | Siddiq Salik, *Witness to Surrender* (1977) | Printed, worked out from page headers; may be one page out | Army press officer in Dhaka |
+| **Raja** | Maj. Gen. Khadim Hussain Raja, *A Stranger in My Own Country* | PDF pages of an online reproduction, **not the printed book** | Commander of 14 Division; co-wrote Operation Searchlight |
+| **Farman** | Maj. Gen. Rao Farman Ali, *How Pakistan Got Divided* | Printed | Ran civil affairs; co-wrote Operation Searchlight |
+| **Niazi** | Lt. Gen. A. A. K. Niazi, *The Betrayal of East Pakistan* | PDF | Eastern Command from April 1971 |
+
+### Contempt for Bengalis
+
+| Who said it | Words | Reported by |
+|---|---|---|
+| **A general "in Yahya's confidence"**, late December 1970 | "we will not allow these black bastards to rule over us" | Salik 29. The general is not named |
+| **Niazi**, on taking command, April 1971 | In Urdu: "Main is haramzadi qaum ki nasal badal doon ga", translated in the book as "I will change the race of this bastard nation". He threatened to "let his soldiers loose on their womenfolk" | Raja 64, who was in the room |
+| **Niazi** | Asked Raja: "When are you going to hand over your concubines to me?" | Salik 92, who had it from Raja |
+| **Niazi** | "We are in enemy territory... You get it from the people." | Farman 115 |
+| **Maj. Gen. Rahim Khan** | Bengalis were "timid people and should have been subdued long ago" | Raja 63, from his wife |
+| **A "hawk" close to Yahya** | "no political settlement with the Bingos till they are sorted out well and proper" | Salik, about 106. Not named |
+| **Captain Chaudhry**, 26 March | "The Bengalis have been sorted out well and proper, at least for a generation" | Salik 78 |
+| **Major Malik**, same talk | "they only know the language of force. Their history says so" | Salik 78 |
+
+- **Niazi and the "race" remark has two sources.** Farman separately says Niazi "wanted to change the racial structure of East Pakistan" (116). He does not say he heard it, and both men disliked Niazi. Niazi's own book has no such remark that I found.
+- **Raja says a Bengali officer, Major Mushtaq, shot himself the next morning**, and calls him "the first casualty of Niazi's words". Raja 64.
+- Raja's text gives March for some of these events. The context shows April.
+
+### Hindus and "Hindu influence"
+- **Niazi** "poured his wrath on the Bengalis, particularly Hindus and the intellectuals", who "in his opinion, nurtured Bengali nationalism". Salik 92
+- **Niazi's own book:** Hindu teachers shaped the young against West Pakistan (45). A Bengali government would be an "iron fist in the velvet glove" of the Hindus, and West Pakistan needed protection from "the Hindu-controlled Bengalis" (46). **This is very close to Ayub.**
+- **Raja:** "Bengali Hindus became one with the Bengali Muslims" through language and "the so-called Bengali culture" (69). The Hindu minority "did all they could" to widen the differences (68).
+- **The troops:** some had no heart to die for Bengalis "who had chosen to side with the Hindus to kill their fellow Muslims". Salik 117
+- **Farman:** reinforcements must have been told that Bengalis had revolted against Islamic Pakistan. "For some, the Bengalis must have been painted as Kafirs" (116). **He is guessing how it happened, but it fits what the troops did.**
+
+### Colonial attitude
+- **Raja:** West Pakistani civil servants had "a haughty, colonial attitude" and saw themselves as "successors of the British rulers" (71).
+- **Farman:** the bureaucrats' treatment of Bengalis "was similar to that of the British Raj" (18).
+
+### Each general's own record
+
+| General | What he says of himself | What to set against it |
+|---|---|---|
+| **Farman Ali** | Opposed military action, called Niazi's attitude "abominable" (119), and said people cannot be ruled "through force alone" (224) | He co-wrote Operation Searchlight. He praises the Razakars' "magnificent job, by and large" (117) and suggests India's propaganda explains much of the outcry |
+| **Khadim Raja** | Critical of the "hawks" | He co-wrote Searchlight. Salik reports him threatening on 6-7 March to "kill all the traitors and, if necessary, raze Dacca to the ground" (53). His own book calls Bengalis "very volatile" and villagers "indolent or unemployed" (70) |
+| **Niazi** | Condemns Tikka's "stark cruelty" (55); ordered an end to looting and rape on 15 April 1971 (258) | The quotations above. The Hamoodur Rahman report found evidence that his words encouraged killing and rape |
+
+### A famous quotation that should not be used against Farman Ali
+**"The green of East Pakistan will be painted red"** was written in Farman's desk diary. Niazi presents it as a plan for bloodshed (55).
+- **Farman's explanation (256-257):** he was noting down words from a left-wing rally in June 1970, meaning green Islam would become red communism.
+- **The Hamoodur Rahman Commission** saw the original diary and found his explanation "appears to us to be correct" (quoted by Farman, 257).
+- **It was Pakistan's own commission, and Farman is the one quoting it.** Even so, do not present the line as proof of a plan to kill.
+
+### Dissenters
+- **Lt. Gen. Yaqub Khan's** resignation message warned that a military solution "would mean civil war and large scale killings of unarmed civilians and would achieve no sane aim". Raja 41, footnote quoting Anwar Dil (ed.; the scan reads "Oil"), *Strategy, Diplomacy, Humanity* (2005), pp. 280-284; check the original.
+- **Brig. Abdullah** treated Bengalis "as brothers" in Rangpur (Farman 116). **But an officer told the Hamoodur Rahman Commission that a Brigadier Abdullah Malik gave a written order to kill Hindus** (section 1). They may be the same man. Check before praising him.
+
+### What the memoirs add up to
+- **Contempt for Bengalis was spoken openly among senior officers**, before and after 25 March.
+- **The "Hindu influence" idea runs from Ayub to Niazi and Raja to the ordinary soldier.** This is the strongest pattern.
+- **None of the passages read describes a plan to exterminate Bengalis.** The language is about ruling, punishing and teaching a lesson.
+- **Limits:** the worst remarks are all reported by someone else, written down years later. The books were searched by keyword, not read in full.
+
+**Safe wording:** "Memoirs by Pakistani officers record open contempt for Bengalis among senior commanders. Siddiq Salik quotes an unnamed general saying in December 1970, 'we will not allow these black bastards to rule over us.' Khadim Hussain Raja says General Niazi vowed to 'change the race' of the Bengalis."
+
+---
+
+## 4. Was it like the Nazis and the Jews?
 
 | | Nazi Germany | Pakistan army, 1971 |
 |---|---|---|
@@ -104,7 +172,7 @@ The Nazi column is general knowledge, not from the project's sources.
 
 ---
 
-## 4. Two common claims
+## 5. Two common claims
 
 ### "They eradicated the Hindus"
 **No, but the army killed many and drove out millions.** Hindus were 18.5% of the population in 1961 and [13.5% in 1974](https://en.wikipedia.org/wiki/Hinduism_in_Bangladesh) [SEARCH]. Migration before and after the war explains part of the fall.
@@ -117,9 +185,9 @@ The Nazi column is general knowledge, not from the project's sources.
 
 ---
 
-## 5. To check next
+## 6. To check next
 1. **Every Ayub quotation against the scan**, starting with pp. 200, 517-518 and 547.
 2. **Gary Bass, *The Blood Telegram* (2013)** and **Yasmin Saikia, *Women, War, and the Making of Bangladesh* (2011)**. Neither was opened.
 3. **The review of Bass in *International Security* 39(2)** and **"Denying the Denial: Reappraisal of 'Genocide' in East Pakistan"**. Both blocked automated access.
-4. **Other elite voices**, to test whether Ayub was typical: memoirs of Yaqub Khan, Farman Ali, Khadim Hussain Raja and G. W. Choudhury.
+4. **Printed copies of Raja and Salik**, for page numbers and exact wording. Then Gul Hassan, A. O. Mitha, Fazal Muqeem Khan and G. W. Choudhury, none of which was opened.
 5. **Punjab census tables, 1951 and 2023**, from the Pakistan Bureau of Statistics.

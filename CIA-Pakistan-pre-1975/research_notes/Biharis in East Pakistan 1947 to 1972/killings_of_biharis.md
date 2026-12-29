@@ -197,7 +197,7 @@ There were revenge killings in December 1971 and January 1972, but British, UN a
 - The pattern after December is of repeated local killings, one large massacre, and mass confinement in camps, rather than continuous mass killing.
 
 ### Gaps
-- British files FCO 37/1063-1067, "Discrimination against Biharis in Bangladesh" (1972), are the best unread source on Khulna and Mirpur. Only catalogue pages are held locally.
+- British files FCO 37/1063-1067, "Discrimination against Biharis in Bangladesh" (1972), are unread. Only catalogue pages are held locally. Folders 2-5 (1064-1067) are tagged "massacre", but no record lists Khulna or Mirpur as a place, so whether they cover those events is not known. Related, also unread: FCO 37/1016 (persecution of non-Bengalis, 1971-72), 1260-1261 (situation of Biharis, 1973) and 1439-1440 (the same, 1974).
 - Reports of a mass grave at Dinajpur and of Biharis taken from Saidpur to be killed (Braumann, *Stern*, 12 March 1972) are known only from FCR item 27.
 
 ---

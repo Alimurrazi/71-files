@@ -18,6 +18,18 @@ Biharis were on both ends of the violence of 1971. Some served the Pakistan army
 
 **Settlement made them visible.** Many went to the northern railway towns (Saidpur, Parbatipur, Rangpur, Dinajpur) and to colonies at Mohammadpur and Mirpur in Dhaka, and others to Chittagong and Khulna. The state favoured them in some ways, including loans, housing and certain jobs. Rahman and van Schendel write that they received facilities ["not available to Bengali immigrants"](https://pure.uva.nl/ws/files/4038721/152918_230879.pdf). Yet the same article quotes Chief Minister Ataur Rahman Khan in 1956 on refugees living in camps and railway wagons "in filth, squalor and dirt". Most were poor. Politics widened the gap. After many sided with the ruling elite in the 1954 election, "Bihari" replaced "muhajir" in common use (same article, p. 567). In 1970 most are said to have backed the [Muslim League](https://www.justice.gov/eoir/vll/country/world_directory_minorities/bangladesh/biharis.pdf) or Jamaat-i-Islami, but no source gives constituency figures.
 
+## How each side saw the other: from welcome to suspicion
+
+**Biharis were first welcomed, then distrusted.** They arrived as *mohajirs*, a respectful religious word, and were ["initially welcomed by fellow Muslims"](https://researchonline.lse.ac.uk/id/eprint/131338/1/Redclift%2BHistories%2Bof%2Bdisplacement%2Band%2Bthe%2Bcreation%2Bof%2Bpolitical%2Bspace%2B%28public%2Bversion%29.pdf) (Redclift, PDF p. 52). After many backed the Muslim League in 1954, "Bihari" came into use as a term of abuse (p. 54). By the 1960s, in the scholar Partha Ghosh's words, they were seen as "conduits of the West Pakistani 'colonialists', who were not to be trusted" (quoted p. 53).
+
+**The contempt ran both ways.** Some of the newcomers "saw themselves as the custodians of a finer Islamic culture, flaunting their superiority over the Muslims of Bengal" (Hayat, cited in Redclift, p. 51). No source measures how common either view was.
+
+**Four things fed the tension: pay, language, politics and living apart.** At the Karnaphuli paper mill a Bengali union leader complained in April 1953 that Bengali clerks earned [Rs 90 to 150 and outsiders Rs 150 to 300](https://www.thedailystar.net/slow-reads/focus/news/bengali-and-non-bengali-riots-karnaphuli-paper-mills-3631121). Managers there used Biharis as guards and as "a buffer" against Bengali workers, a role that hid how vulnerable they were as refugees. For Bengalis, Urdu stood for rule from West Pakistan; for Biharis it was their own identity. Many had fled massacres in India, so a united Pakistan looked like their only safety. In separate colonies, prayer at the mosque was often the only contact between the two groups (Redclift, p. 52).
+
+**Even so, deadly clashes between the two were few.** This research found three between 1947 and 1970: Karnaphuli and Adamjee in 1954, and Dhaka in 1969. The large riots of 1950 and 1964 were attacks on Hindus.
+
+**Bengali leaders called for Biharis to be protected.** On 3 March 1971 Sheikh Mujib said Biharis and non-Muslims ["are our sacred trust"](../../foreign-reports-1971/indian/text/1971_bangla-desh-documents-vol-1.txt) (*Dawn*, 4 March, reprinted in *Bangla Desh Documents*, vol. 1, p. 196). He repeated the appeal on 7 March. It did not prevent the massacres described below. The evidence is set out in [a separate note](<../research_notes/Biharis in East Pakistan 1947 to 1972/how_bengalis_saw_biharis.md>).
+
 ## Riots before 1971: the role changed from one event to the next
 
 | Event | Main victims | Bihari or non-Bengali role | Strength of evidence |

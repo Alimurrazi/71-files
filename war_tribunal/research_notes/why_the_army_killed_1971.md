@@ -1,6 +1,7 @@
 # Why did the Pakistan army kill so many people in 1971?
 
 > **Status, 29 December 2026.** Researched by a Claude agent; no human has checked it.
+> **See also** [west_pakistani_attitudes_to_bengalis.md](west_pakistani_attitudes_to_bengalis.md) for politicians, civil servants and ordinary people.
 > **Scope:** motive and mentality. For what happened and the death totals, see [violence_against_bengalis_1971.md](violence_against_bengalis_1971.md).
 
 ## How to read this
@@ -73,7 +74,8 @@ Ayub was president until March 1969. He was **out of power in 1971** and did not
 
 **Evidence that others shared it**
 - The **foreign minister** told him East Pakistanis were "incapable of seeing beyond their nose" (11 April 1967, p. 134).
-- **Qazi Qadir**, a Muslim League worker, told him "Bengalis are by nature treacherous and unreliable" (15 December 1967, p. 243). Ayub called this "startling". **Do not credit these two quotations to Ayub.**
+- **Corrected 29 December 2026: do not use Qazi Qadir here.** He told Ayub that "Bengalis are by nature treacherous and unreliable" (15 December 1967, p. 243), but Ayub calls him "our minister in East Pakistan", so he was a provincial minister and very probably a Bengali himself. An earlier version listed him as evidence of West Pakistani opinion.
+- **Do not credit the foreign minister's words to Ayub.**
 - HRC's witness says the hatred reached "Generals" (section 1).
 
 **Evidence against treating the elite as one mind**

@@ -8,3 +8,6 @@ foreign-reports-1971/**
 !foreign-reports-1971/**/
 !foreign-reports-1971/index.csv
 !foreign-reports-1971/README.md
+
+# 15-volume Bangladesh war documents: extracted text, OCR, page images and translations stay on disk only
+/bangladesh-documents/

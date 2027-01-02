@@ -8,3 +8,11 @@ foreign-reports-1971/**
 !foreign-reports-1971/**/
 !foreign-reports-1971/index.csv
 !foreign-reports-1971/README.md
+
+# Pakistani state documents before 1971: only the index and README files go to GitHub
+pakistani-documents-pre-1971/**
+!pakistani-documents-pre-1971/**/
+!pakistani-documents-pre-1971/index.csv
+!pakistani-documents-pre-1971/research_notes/*.md
+!pakistani-documents-pre-1971/README.md
+!pakistani-documents-pre-1971/national-assembly-all-sittings.csv

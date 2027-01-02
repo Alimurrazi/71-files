@@ -16,3 +16,6 @@ pakistani-documents-pre-1971/**
 !pakistani-documents-pre-1971/research_notes/*.md
 !pakistani-documents-pre-1971/README.md
 !pakistani-documents-pre-1971/national-assembly-all-sittings.csv
+
+# 15-volume Bangladesh war documents: extracted text, OCR, page images and translations stay on disk only
+/bangladesh-documents/
